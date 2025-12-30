@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "image-convert": "^0.1.33"
+  }
+}
